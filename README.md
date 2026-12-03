@@ -1,4 +1,4 @@
-#Research Datasets for Evidence Constrained Fuzzy Set Design
+# Research Datasets for Evidence Constrained Fuzzy Set Design
 
 This repository provides two datasets used in the research manuscript entitled An Evidence Constrained Framework Combines Kernel Density Estimation and Local Plateaus with Auditable Preference Based Selection, submitted to the journal Discover Computing.
 
