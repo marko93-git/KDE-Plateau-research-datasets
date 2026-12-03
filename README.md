@@ -4,7 +4,7 @@ This repository provides two datasets used in the research manuscript entitled A
 
 The datasets support the experimental evaluation of evidence constrained fuzzy membership function construction using kernel density estimation and locally supported plateaus, followed by deterministic preference based candidate selection and constitution guided LLM decision support.
 
-1. Oil and Gas Dataset
+## 1. Oil and Gas Dataset
 
 File: oil and gas dataset.csv
 
