@@ -24,7 +24,7 @@ The dataset was constructed from simulation based calculations performed by stud
 
 The records represent educational simulation results rather than direct measurements from operational oil and gas wells.
 
-2. Student Performance Dataset
+## 2. Student Performance Dataset
 
 File: student performance dataset.csv
 
@@ -44,19 +44,19 @@ Available educational performance results served as a reference for entering rep
 
 In the associated research, Practice score was selected as the target variable, while Total points, Attendance rate, and Study hours were used as numerical input attributes.
 
-3. Research Context
+## 3. Research Context
 
 The datasets were used to evaluate a framework combining class conditional kernel density estimation, evidence based plateau eligibility, hybrid fuzzy membership function construction, deterministic preference based selection, and constitution guided large language model decision support.
 
 The evaluation considers the construction and selection of fuzzy membership function candidates rather than improvements in predictive classification accuracy.
 
-4. Data Availability
+## 4. Data Availability
 
 The CSV files are publicly accessible through this repository to support transparency and reproducibility of the associated research.
 
 The datasets are provided for research and educational reference purposes. Their educational and simulation based origins should be considered when interpreting the results.
 
-5. Citation
+## 5. Citation
 
 If these datasets are used in academic research, please cite the associated manuscript once its final publication details become available.
 
